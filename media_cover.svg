@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">OpsPilot Agent Cover</title>
+  <desc id="desc">Cover image for a business AI agent project showing secure ticket triage workflow.</desc>
+  <rect width="1280" height="720" fill="#f7f9fc"/>
+  <rect x="72" y="70" width="1136" height="580" rx="18" fill="#ffffff" stroke="#d9e0ea" stroke-width="3"/>
+  <text x="120" y="155" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#18212f">OpsPilot Agent</text>
+  <text x="122" y="205" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#647084">Secure customer request triage for small business teams</text>
+  <g transform="translate(120 280)">
+    <rect width="250" height="120" rx="10" fill="#eef8f5" stroke="#9fc9bd"/>
+    <text x="28" y="52" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#27745f">Security Scan</text>
+    <text x="28" y="86" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#3d675d">Redact and block</text>
+  </g>
+  <g transform="translate(515 280)">
+    <rect width="250" height="120" rx="10" fill="#edf5fb" stroke="#99bed6"/>
+    <text x="28" y="52" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#176b87">ADK Agent</text>
+    <text x="28" y="86" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#486779">Coordinate tools</text>
+  </g>
+  <g transform="translate(910 280)">
+    <rect width="250" height="120" rx="10" fill="#fff7e8" stroke="#dfc17e"/>
+    <text x="28" y="52" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#8a5b12">MCP Server</text>
+    <text x="28" y="86" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#7b6235">Policy and SLA</text>
+  </g>
+  <path d="M385 340 H495" stroke="#647084" stroke-width="5" stroke-linecap="round"/>
+  <path d="M475 324 L505 340 L475 356" fill="none" stroke="#647084" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M780 340 H890" stroke="#647084" stroke-width="5" stroke-linecap="round"/>
+  <path d="M870 324 L900 340 L870 356" fill="none" stroke="#647084" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="120" y="482" width="1040" height="70" rx="10" fill="#101820"/>
+  <text x="150" y="527" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#eaf2f8">Input request → secure checks → route team → SLA action plan</text>
+</svg>
